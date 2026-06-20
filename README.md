@@ -61,6 +61,7 @@ Image generated through [DALL-E mini](https://huggingface.co/spaces/dalle-mini/d
 * [DPAM](https://github.com/CongLabCode/DPAM) - A Domain Parser for AlphaFold Models. [[Paper](https://www.biorxiv.org/content/10.1101/2022.09.22.509116v1.full)]  
 * [ModelAngelo](https://github.com/3dem/model-angelo) - Automatic atomic model building program for Electron cryo-microscopy (cryo-EM) maps. [[Paper](https://arxiv.org/abs/2210.00006)]  
 * [DiffDock](https://github.com/gcorso/DiffDock) - Diffusion steps, twists, and turns for Molecular Docking. [[Paper](https://arxiv.org/abs/2210.01776)].  
+* [Matcha](https://github.com/LigandPro/Matcha) - Multi-stage Riemannian flow matching for accurate and physically valid molecular docking. [[Paper](https://arxiv.org/abs/2510.14586)]  
 * [PDBench](https://github.com/wells-wood-research/PDBench) - A dataset and software package for evaluating fixed-backbone sequence design algorithms. [[Paper](https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btad027/6986968?login=false)]  
 * [vcMSA](https://github.com/clairemcwhite/vcmsa) - A Python library to run **v**ector **c**lustering **M**ultiple **S**equence **A**lignment. [[Paper](https://www.biorxiv.org/content/10.1101/2022.10.21.513099v1.full)]  
 * [Ankh](https://github.com/agemagician/Ankh) - A optimized Protein Language Model. [[Paper](https://arxiv.org/abs/2301.06568v1)]  
