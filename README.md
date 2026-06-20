@@ -32,6 +32,7 @@ Image generated through [DALL-E mini](https://huggingface.co/spaces/dalle-mini/d
 * [Chem Faiss](https://github.com/ritabratamaiti/Chem-Faiss) - Vector similarity search functionality from Faiss, in conjunction with chemical fingerprinting to build a scalable similarity search architecture for compounds/molecules.  
 * [DECIMER](https://github.com/Kohulan/DECIMER-Image-to-SMILES) - Deep lEarning for Chemical ImagE Recognition (DECIMER): it translates a bitmap image of a molecule into a SMILES. [[Paper](https://jcheminf.biomedcentral.com/articles/10.1186/s13321-020-00469-w)]  
   * [DECIMER Image Transformer](https://github.com/Kohulan/DECIMER-Image_Transformer) - The DECIMER (Deep lEarning for Chemical ImagE Recognition) 2.1 project.  
+* [MarkushGrapher-2](https://github.com/LigandPro/MarkushGrapher) - End-to-end multimodal recognition of molecular and Markush structures from chemical document images. [[Paper](https://arxiv.org/abs/2603.28550)]  
 * [STOUT](https://github.com/Kohulan/Smiles-TO-iUpac-Translator) - Transformer based SMILES to IUPAC Translator.  
 * [CLAMP](https://github.com/ml-jku/clamp) - CLAMP (Contrastive Language-Assay Molecule Pre-Training): natural language to predict the most relevant molecule, given a textual description of a bioassay, without training samples. [[Paper](https://arxiv.org/abs/2303.03363v1)].  
 * [molplotly](https://github.com/wjm41/molplotly) - An add-on to Plotly built on RDKit which allows 2D images of molecules to be shown in Plotly figures when hovering over the data points.  
